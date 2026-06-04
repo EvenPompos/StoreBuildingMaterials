@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7a8035a06fd54d36b4b4e2a2a9280abd" Name="Diagram1">
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Manufactures" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.OrderItems" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Orders" Width="1.5" PointX="3" PointY="15" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.PointVudachies" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Postavshikes" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Roles" Width="1.5" PointX="1.5" PointY="21.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.TovarNames" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Tovars" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="StoreBuildingMaterialsModel.Users" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Tovars__Categori__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Tovars__Manufact__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__OrderItem__Order__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__OrderItem__Tovar__66603565" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Orders__ClientID__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Orders__OrderSta__628FA481" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Orders__PointVud__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Tovars__Images__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Users__RolesID__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="StoreBuildingMaterialsModel.FK__Tovars__TovarNam__59FA5E80" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
